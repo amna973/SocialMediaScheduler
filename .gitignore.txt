@@ -1,0 +1,17 @@
+# Visual Studio cache and temporary files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+*.sdf
+*.cache
+*.log
+
+# NuGet packages
+*.nupkg
+packages/
+
+# VS Code settings (optional)
+.vscode/
